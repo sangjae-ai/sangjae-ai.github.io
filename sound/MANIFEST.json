@@ -18,6 +18,61 @@
         "seamSampleJump": 0.0011,
         "bodyJumpP99": 0.0369
       }
+    },
+    {
+      "file": "sound/el-mok.m4a",
+      "bytes": 43501,
+      "generator": "Google Lyria 3 Clip (google/lyria-3-clip-preview) via OpenRouter",
+      "generatedOn": "2026-10-01",
+      "costUsd": 0.04,
+      "prompt": "tools/sound/prompts/el_mok.txt",
+      "promptSha256": "6e5d35b4d83844ef6b2a831cb32440118117235d12ae76e82d66b041081fa42c",
+      "rawSha256": "62e1aca04d30262b7ab3af3b4cdb190c30f108a344ebe3bcbbf9ee1aa4a2f5a5",
+      "how": "tools/sound/stingers.py — 앞 12초 중 가장 또렷한 3.5초(11.8s~) · 페이드 20ms/900ms · -18 LUFS · AAC 96k"
+    },
+    {
+      "file": "sound/el-hwa.m4a",
+      "bytes": 43477,
+      "generator": "Google Lyria 3 Clip (google/lyria-3-clip-preview) via OpenRouter",
+      "generatedOn": "2026-10-01",
+      "costUsd": 0.04,
+      "prompt": "tools/sound/prompts/el_hwa.txt",
+      "promptSha256": "240bdcbca4142d443e44bfc51f3845cf541fa1d56c5b37c2f4c8506e7995f83c",
+      "rawSha256": "7c6d9af48ad037429c153afe6c110b1d031b8532adb908c196dc9556f0bcc9d0",
+      "how": "tools/sound/stingers.py — 앞 12초 중 가장 또렷한 3.5초(10.1s~) · 페이드 20ms/900ms · -18 LUFS · AAC 96k"
+    },
+    {
+      "file": "sound/el-to.m4a",
+      "bytes": 43560,
+      "generator": "Google Lyria 3 Clip (google/lyria-3-clip-preview) via OpenRouter",
+      "generatedOn": "2026-10-01",
+      "costUsd": 0.04,
+      "prompt": "tools/sound/prompts/el_to.txt",
+      "promptSha256": "8eaad2089f77e09d4e4b5e42f2c3470c19af355df19a31a6684fc49fc597a6ee",
+      "rawSha256": "65e69c5de0d07ee9b0a39a5ef384c9272508dda9b5a96a38e4b2f9636162a294",
+      "how": "tools/sound/stingers.py — 앞 12초 중 가장 또렷한 3.5초(5.6s~) · 페이드 20ms/900ms · -18 LUFS · AAC 96k"
+    },
+    {
+      "file": "sound/el-geum.m4a",
+      "bytes": 43449,
+      "generator": "Google Lyria 3 Clip (google/lyria-3-clip-preview) via OpenRouter",
+      "generatedOn": "2026-10-01",
+      "costUsd": 0.04,
+      "prompt": "tools/sound/prompts/el_geum.txt",
+      "promptSha256": "b8c22539df1ba44983dfec1d4857a34a3d3d7aa23bcc7f1ef527dfa29197335e",
+      "rawSha256": "1a0f7c5bb6b534019ebde6a5c09df47b9721f6fbc518ad12d688be6a8bf44be3",
+      "how": "tools/sound/stingers.py — 앞 12초 중 가장 또렷한 3.5초(3.3s~) · 페이드 20ms/900ms · -18 LUFS · AAC 96k"
+    },
+    {
+      "file": "sound/el-su.m4a",
+      "bytes": 43541,
+      "generator": "Google Lyria 3 Clip (google/lyria-3-clip-preview) via OpenRouter",
+      "generatedOn": "2026-10-01",
+      "costUsd": 0.04,
+      "prompt": "tools/sound/prompts/el_su.txt",
+      "promptSha256": "b6d5b27d8cc282b47727a6870cc1df9441e9fb151f1d2d83236d98180d34aaa1",
+      "rawSha256": "0372a3c8a8559aa96f8d81587eaa2a45efc19a0d8b6dd5a42632bc1094ad497d",
+      "how": "tools/sound/stingers.py — 앞 12초 중 가장 또렷한 3.5초(11.2s~) · 페이드 20ms/900ms · -18 LUFS · AAC 96k"
     }
   ],
   "sfxSlots": {

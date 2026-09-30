@@ -2,7 +2,7 @@
   "$comment": "생성형 그림의 출처 봉인. 재생성은 같은 그림을 보장하지 않는다 — 대신 어디서 왔는지를 적는다. 그림 안에 글자·실존 인물·기존 캐릭터를 넣지 않는다(프롬프트의 Hard exclusions). AI 기본법 생성물 표시는 화면 바닥 한 줄(page.tsx)이 진다.",
   "generator": "codex exec (codex-cli 0.158.0) · built-in image_gen (GPT Image) · 구독 사용량 — API 키 폴백 금지",
   "generatedOn": "2026-09-29",
-  "finishedOn": "2026-09-29",
+  "finishedOn": "2026-10-01",
   "styleSheet": "tools/art/prompts/*.txt 의 첫 세 문단 — 파일마다 같다",
   "assets": [
     {
@@ -100,6 +100,234 @@
       "promptSha256": "53c630ea6a1b885d1bee206dda3695d15853ff1b421a14bb418705860f099e35",
       "rawSha256": "074e7dbd83382eeb59dda03aedec9875cbc8ea4951f387f9f862bce7755f4d54",
       "how": "가운데 정사각 크롭 → 480×480 WebP q82"
+    },
+    {
+      "file": "art/dm-gap.webp",
+      "bytes": 71070,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/10_dm_gap_great_tree.txt",
+      "promptSha256": "704f1475115c52cb3932ae19a989b4b36b8d9959e0b336eccef2396308ed4c23",
+      "rawSha256": "3e7c3fd06d782398e2ba5c57fcd9f69332ccb81899b29b401c1984d2b37f7aea",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q80"
+    },
+    {
+      "file": "art/dm-eul.webp",
+      "bytes": 54206,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/11_dm_eul_vine.txt",
+      "promptSha256": "69e83c889fdce3902edad763c1c6c2140c35e49c8be646aa06ca0dd5a2e8410c",
+      "rawSha256": "6b421f25c89205c1f772e6dc140e360f15f230b9e5b5054db9f0c31957550b50",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q80"
+    },
+    {
+      "file": "art/dm-byeong.webp",
+      "bytes": 61616,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/12_dm_byeong_sun.txt",
+      "promptSha256": "4dcc37467bf8f85854e28ff70d31d884cc7221f673fb67e7a0e1136cca2a6c60",
+      "rawSha256": "44a88eccb5a55eb3d26d8ef754f8d16c1d0adc899c01b203fa3377da9e7ddfce",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q80"
+    },
+    {
+      "file": "art/dm-jeong.webp",
+      "bytes": 52176,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/13_dm_jeong_lantern.txt",
+      "promptSha256": "90cd946e295daf985029597bfb5e38ffd81ee18e4d2cc9cfd47ae94b1a664eb3",
+      "rawSha256": "b181710c6a6824dd0e687cd679179a26ad6f64550a0a51c45ff5548899489200",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q80"
+    },
+    {
+      "file": "art/dm-mu.webp",
+      "bytes": 59444,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/14_dm_mu_mountain.txt",
+      "promptSha256": "3ebe3e46759e25f24aeabbfa829b74506e0db534e5f3a3248f2691a6c1e495c3",
+      "rawSha256": "56b6f4f1a75e6e406dc7f807edde95dec82df8306f56cd20e07dd8474f4f9f88",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q80"
+    },
+    {
+      "file": "art/dm-gi.webp",
+      "bytes": 69646,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/15_dm_gi_field.txt",
+      "promptSha256": "f198cb4177c7c919913bb44c299a1dfa771831221664831090146d15bb3c71d8",
+      "rawSha256": "9cae6afdabdf5b29ebcab8666d8be310b84a74c45832d08a58903ccd779df7ea",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q80"
+    },
+    {
+      "file": "art/dm-gyeong.webp",
+      "bytes": 82730,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/16_dm_gyeong_iron.txt",
+      "promptSha256": "d2f26c099d605e067f89072e2273826d73fe6ed139822e71de1932ed9db94b07",
+      "rawSha256": "584185040cf83227b88b33225517767544bddbb44e7fa76a53349ecd18c0db57",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q80"
+    },
+    {
+      "file": "art/dm-sin.webp",
+      "bytes": 55828,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/17_dm_sin_jewel.txt",
+      "promptSha256": "decfd28d0087bfa841adca6f9c9c62e706688171fcba331311da76ee7289409c",
+      "rawSha256": "00fc6e8327a754ce841b954161fd2be88ef84163fbf0780dd2c159c4948fba3a",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q80"
+    },
+    {
+      "file": "art/dm-im.webp",
+      "bytes": 75696,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/18_dm_im_great_water.txt",
+      "promptSha256": "0ed073b701f376e2f41c558721949c30920dabee7c779faf7a0106a356accf36",
+      "rawSha256": "fca9214366bec198a84685279eca3d35abbf5ec9dc20993e93d3b6b97910b88c",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q80"
+    },
+    {
+      "file": "art/dm-gye.webp",
+      "bytes": 69772,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/19_dm_gye_drizzle.txt",
+      "promptSha256": "21c10eb23f6c540d46d9902f348243c941bb863058da75bd08c52a4ac6260862",
+      "rawSha256": "e31ca982f59775585fa67bad02a446ba5130a9ae95bbb16d0f8ec520c0f2e63c",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q80"
+    },
+    {
+      "file": "art/element-mok.webp",
+      "bytes": 13684,
+      "size": [
+        240,
+        240
+      ],
+      "prompt": "tools/art/prompts/20_el_mok_wood.txt",
+      "promptSha256": "ba8e6f6c902bc846cfba1843aa564a5880417276bc80490b62343f76851628eb",
+      "rawSha256": "344401f3bf954a2b7371de0e45e71e1c25ea748fcf5e07e6221c7907b7d71bf6",
+      "how": "가운데 정사각 크롭 → 240×240 WebP q80"
+    },
+    {
+      "file": "art/element-hwa.webp",
+      "bytes": 16118,
+      "size": [
+        240,
+        240
+      ],
+      "prompt": "tools/art/prompts/21_el_hwa_fire.txt",
+      "promptSha256": "6607476720d1995dc010c084424b8b855efd9edffb2766bd1f6be8a26a1526a8",
+      "rawSha256": "e6711beebd56a6748e7606a6de6ba800216c04c64f1cb498e2a3fa089bf098f3",
+      "how": "가운데 정사각 크롭 → 240×240 WebP q80"
+    },
+    {
+      "file": "art/element-to.webp",
+      "bytes": 11936,
+      "size": [
+        240,
+        240
+      ],
+      "prompt": "tools/art/prompts/22_el_to_earth.txt",
+      "promptSha256": "43d4baf03b68a33bdee3b180c14c3a2e9d2b833faa3743efff23b49b369b3af9",
+      "rawSha256": "8331906b6b5d730c05fddcb0e0ccdb66de19c6b40862199c030bca41551a9eff",
+      "how": "가운데 정사각 크롭 → 240×240 WebP q80"
+    },
+    {
+      "file": "art/element-geum.webp",
+      "bytes": 14530,
+      "size": [
+        240,
+        240
+      ],
+      "prompt": "tools/art/prompts/23_el_geum_metal.txt",
+      "promptSha256": "a19e08590b1c5648d8b8571b5bd47542feaa40d12bedebadc0807df1093f9341",
+      "rawSha256": "6b969bda6f2ed6ad6a93617e3db86454cec91ba48c95818b3c0d3b16157758af",
+      "how": "가운데 정사각 크롭 → 240×240 WebP q80"
+    },
+    {
+      "file": "art/element-su.webp",
+      "bytes": 12568,
+      "size": [
+        240,
+        240
+      ],
+      "prompt": "tools/art/prompts/24_el_su_water.txt",
+      "promptSha256": "2cb9d1c2e04b19123b905e1222cdfb2e32efcc031f3157e9b16d8440058f4171",
+      "rawSha256": "32e00ab84c588adadf796bed2215d65771f85d3cf87546a86dafd8184991edb6",
+      "how": "가운데 정사각 크롭 → 240×240 WebP q80"
+    },
+    {
+      "file": "art/phase-hoe.webp",
+      "bytes": 45314,
+      "size": [
+        360,
+        360
+      ],
+      "prompt": "tools/art/prompts/25_ph_hoe_opening.txt",
+      "promptSha256": "bebfbb0a59fdd35c4a111ab9e4b9b89bca09d8cdaa1f5df0e7a4a65c8f557964",
+      "rawSha256": "e9680d2a316b6b63723c11d4828a51b89c2ad21aa2f711906659ca87b4f7425a",
+      "how": "가운데 정사각 크롭 → 360×360 WebP q80"
+    },
+    {
+      "file": "art/phase-rin.webp",
+      "bytes": 27546,
+      "size": [
+        360,
+        360
+      ],
+      "prompt": "tools/art/prompts/26_ph_rin_closing.txt",
+      "promptSha256": "8f3ff84e0ef51874dc33e97e0f63bfe6b4d3c0ad3a56792a69a78762db0a1384",
+      "rawSha256": "077cbcc537ebd054f0cb48ce622d88a7a85b480cfeb9bffb4def9879119e7897",
+      "how": "가운데 정사각 크롭 → 360×360 WebP q80"
+    },
+    {
+      "file": "art/phase-mugu.webp",
+      "bytes": 31680,
+      "size": [
+        360,
+        360
+      ],
+      "prompt": "tools/art/prompts/27_ph_mugu_holding.txt",
+      "promptSha256": "96c32584c6c70729f3b41a89ef4aed8842514d58e117a703cb417c43a24595d1",
+      "rawSha256": "16c00f200c787b03edc15aaae13820e6639eb63527128b9cc435ddff700ec5b0",
+      "how": "가운데 정사각 크롭 → 360×360 WebP q80"
+    },
+    {
+      "file": "art/card-back.webp",
+      "bytes": 97998,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/28_card_back.txt",
+      "promptSha256": "dec2a53b412cbbb5920483667c36003faec227546056e3e9d5db425224e12153",
+      "rawSha256": "069c7ef855360b77ca900e6ebbd010960c8e28bed31af6c3c48c41e19ba09dae",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q80"
     },
     {
       "file": "art/key-moonjar.webp",
