@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!--
+    파비콘 — 오행 게이지 «한 칸».
+  
+    🔴 다섯을 다 넣지 않는다. 16px 에서 다섯 원은 뭉개지고, 뭉개진 그림은 탭에서
+       아무것도 구별해 주지 않는다. 포스터의 게이지 하나만 남긴다 — 「아래에서 차오른다」가
+       이 제품의 유일한 그림 문법이고(`page.tsx` 의 ElementWheel · `shareCard.ts`), 원 하나로도
+       그 문법이 읽힌다.
+  
+    🔴 여는 태그를 파일 맨 앞에 둔다 — Next 의 이미지 로더는 앞머리만 읽어 <svg 를 찾는다(주석이 길어져 1024바이트를
+       넘기자 빌드가 「not a valid image」로 죽었다 · 2026-09-30).
+    🔴 색은 다크 팔레트의 gold 토큰(#c9a227) 다 — 🔴 XML 주석 안에는 하이픈 두 개를 못 쓴다(2026-09-30 · 이 파일이 그것 때문에 통째로 안 그려졌다) — `globals.css` 의 다크 블록과 `shareCard.ts` 의
+       PALETTE.gold 가 같은 값이다. 🅿️ 라이트/다크 어느 탭 바탕에서도 서게 어두운 면을 깔았다.
+  
+    🅿️ 글자가 없다 — 래스터·벡터 자산에 넣은 문자열은 가드 레인이 못 읽고 COPY_SAFETY 를
+       비껴간다(`posterShare.ts` 머리글). 한국어는 layout.tsx 가 진다.
+  -->
+  <rect width="32" height="32" rx="7" fill="#14120f"/>
+  <clipPath id="fill"><rect x="5" y="16.4" width="22" height="22"/></clipPath>
+  <circle cx="16" cy="16" r="9.5" fill="#c9a227" clip-path="url(#fill)"/>
+  <circle cx="16" cy="16" r="9.5" fill="none" stroke="#c9a227" stroke-width="1.8" opacity="0.6"/>
+</svg>

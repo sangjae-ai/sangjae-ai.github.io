@@ -1,0 +1,29 @@
+{
+  "$comment": "배경음 출처 봉인. SynthID 워터마크를 제거하지 않았다(재인코딩만). AI 기본법 생성물 표시는 화면 바닥 한 줄(page.tsx)이 진다.",
+  "assets": [
+    {
+      "file": "sound/bgm-moment.m4a",
+      "bytes": 359093,
+      "generator": "Google Lyria 3 Clip (google/lyria-3-clip-preview) via OpenRouter — audioGen/src/openrouter.py",
+      "generatedOn": "2026-09-29",
+      "costUsd": 0.04,
+      "prompt": "tools/sound/prompts/bgm_moment.txt",
+      "promptSha256": "33731e25b68bee09f41fb72a7f73adbdd2afc8e7976feb6a318a44669dd51640",
+      "rawSha256": "25b11ba529d5bf122e2c8075820f1dbf75ca0775b1ebc9ecd17676a1240fbc19",
+      "how": "tools/sound/finish.py — 꼬리 1.5초 등전력 크로스페이드로 이음매 제거 → loudnorm -20 LUFS / TP -1.5 → AAC 96k",
+      "measured": {
+        "seconds": 29.272,
+        "integratedLufs": -20.1,
+        "truePeakDbtp": -6.6,
+        "seamSampleJump": 0.0011,
+        "bodyJumpP99": 0.0369
+      }
+    }
+  ],
+  "sfxSlots": {
+    "cast": "sound/sfx-cast.m4a",
+    "reveal": "sound/sfx-reveal.m4a",
+    "tap": "sound/sfx-tap.m4a",
+    "status": "비어 있음 — 사용자가 제공 예정. 없으면 무음(lib/sound.ts)"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "$comment": "생성형 그림의 출처 봉인. 재생성은 같은 그림을 보장하지 않는다 — 대신 어디서 왔는지를 적는다. 그림 안에 글자·실존 인물·기존 캐릭터를 넣지 않는다(프롬프트의 Hard exclusions). AI 기본법 생성물 표시는 화면 바닥 한 줄(page.tsx)이 진다.",
+  "generator": "codex exec (codex-cli 0.158.0) · built-in image_gen (GPT Image) · 구독 사용량 — API 키 폴백 금지",
+  "generatedOn": "2026-09-29",
+  "finishedOn": "2026-09-29",
+  "styleSheet": "tools/art/prompts/*.txt 의 첫 세 문단 — 파일마다 같다",
+  "assets": [
+    {
+      "file": "art/trigram-1.webp",
+      "bytes": 55310,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/01_geon_heaven.txt",
+      "promptSha256": "2fec555a1ae8d5011900b486df449f3cc31222134492aee89ec5ddd1d709c699",
+      "rawSha256": "a3fef29375e73a8abc29e962509097bca8c6aec2ce2afd493ff7cbbd0dc0f076",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q82"
+    },
+    {
+      "file": "art/trigram-2.webp",
+      "bytes": 66392,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/02_tae_lake.txt",
+      "promptSha256": "b90ef7228e449b98fcbebc094516a50260cd07bf74502cb6d0adc442b80de99d",
+      "rawSha256": "8dd689b45ab51dab8ad702c2b289120e188e425a5d931caab0d513a7aeacf33b",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q82"
+    },
+    {
+      "file": "art/trigram-3.webp",
+      "bytes": 64076,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/03_ri_fire.txt",
+      "promptSha256": "e04668a26d11a3c83f7f2e06e62dc64a86f19b7f07d138c75e5ecdcaada8fcf7",
+      "rawSha256": "31740e967a4fa78faf096853d47e970e6d63c0bac3b817a6d579f258ce7be95a",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q82"
+    },
+    {
+      "file": "art/trigram-4.webp",
+      "bytes": 64542,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/04_jin_thunder.txt",
+      "promptSha256": "52bc0e07f3d573b273411e98f15c86c828eb5134b97060d07d3d72c1e2d7d011",
+      "rawSha256": "2620d021064b38b59cd0381823cf3ea19426eb9beaa93730487d6688c9dd616a",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q82"
+    },
+    {
+      "file": "art/trigram-5.webp",
+      "bytes": 75400,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/05_son_wind.txt",
+      "promptSha256": "58155c4dfa0d547222dd9b67f6cc0f2aa06325936a16cf717bb527ffe4f0f208",
+      "rawSha256": "c0685b893586ff152a2702c8af7a8227b6c45ef6bb824a9a07235702731750c1",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q82"
+    },
+    {
+      "file": "art/trigram-6.webp",
+      "bytes": 56590,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/06_gam_water.txt",
+      "promptSha256": "8b1195efd84dedeac3e6e06627dbcdef5620cef81434eacdc05b00876cd1e4b7",
+      "rawSha256": "83ffc87e9555adcdfa9bbb73673405e0caf5e6f6446984309769f2ec3e5e7c67",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q82"
+    },
+    {
+      "file": "art/trigram-7.webp",
+      "bytes": 61168,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/07_gan_mountain.txt",
+      "promptSha256": "db2b2ad9a330c07bb5ae9e8ad1db5b9c05e84fd6333bc584d4c6340582278f10",
+      "rawSha256": "d1c1a9b3ba15411b4c610b6ff7bc874741f9e85b7233a18b7745406babfcfc40",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q82"
+    },
+    {
+      "file": "art/trigram-8.webp",
+      "bytes": 81268,
+      "size": [
+        480,
+        480
+      ],
+      "prompt": "tools/art/prompts/08_gon_earth.txt",
+      "promptSha256": "53c630ea6a1b885d1bee206dda3695d15853ff1b421a14bb418705860f099e35",
+      "rawSha256": "074e7dbd83382eeb59dda03aedec9875cbc8ea4951f387f9f862bce7755f4d54",
+      "how": "가운데 정사각 크롭 → 480×480 WebP q82"
+    },
+    {
+      "file": "art/key-moonjar.webp",
+      "bytes": 174246,
+      "size": [
+        1200,
+        675
+      ],
+      "prompt": "tools/art/prompts/09_hero_moonjar.txt",
+      "promptSha256": "a9df5bc1e995dd852de6b5695ac9b669d8779f2c550bf7ed175c77954153df51",
+      "rawSha256": "c1c7406997492a4174ada57e0fbc9a9d1bdf5f7f1ef9f75f966bbddde204466c",
+      "how": "16:9 크롭(위 35%) → 1200×675 WebP q82"
+    },
+    {
+      "file": "og-moment.jpg",
+      "bytes": 204861,
+      "size": [
+        1200,
+        630
+      ],
+      "prompt": "tools/art/prompts/09_hero_moonjar.txt",
+      "promptSha256": "a9df5bc1e995dd852de6b5695ac9b669d8779f2c550bf7ed175c77954153df51",
+      "rawSha256": "c1c7406997492a4174ada57e0fbc9a9d1bdf5f7f1ef9f75f966bbddde204466c",
+      "how": "1.905:1 크롭(위 40%) → 1200×630 JPEG q84 — 카카오·X 미리보기가 WebP 를 못 읽는 경우가 있다"
+    }
+  ]
+}
