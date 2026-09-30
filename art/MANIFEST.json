@@ -330,6 +330,138 @@
       "how": "가운데 정사각 크롭 → 480×480 WebP q80"
     },
     {
+      "file": "art/hero-gap.webp",
+      "bytes": 157492,
+      "size": [
+        720,
+        960
+      ],
+      "prompt": "tools/art/prompts/30_hero_gap.txt",
+      "promptSha256": "5ac0133424e4768d1fbb4199662411de4414b580d5b55f092615bd40eecbd45f",
+      "rawSha256": "864416a925bc59102fd3da2dc93b0502242530220e4b4c2c3ff50cc04ff6721d",
+      "how": "3:4 크롭(위 40%) → 720×960 WebP q78"
+    },
+    {
+      "file": "art/hero-eul.webp",
+      "bytes": 145664,
+      "size": [
+        720,
+        960
+      ],
+      "prompt": "tools/art/prompts/31_hero_eul.txt",
+      "promptSha256": "c5c614e5ac52ab4f491c234c16dca8923e793fd925f155c6775d421498299edd",
+      "rawSha256": "b536da6ec2844f0677fea88360446f2e42c5295d719f67a7d970722c06021c26",
+      "how": "3:4 크롭(위 40%) → 720×960 WebP q78"
+    },
+    {
+      "file": "art/hero-byeong.webp",
+      "bytes": 160496,
+      "size": [
+        720,
+        960
+      ],
+      "prompt": "tools/art/prompts/32_hero_byeong.txt",
+      "promptSha256": "e2c43a0c321328a86344307db069a4c47eae9880b6576ccea59fdade3ab36ed3",
+      "rawSha256": "5d65fb2de3c545af5c585036b8ee3101b242976aabfc4ae848fbd07d2824f2ba",
+      "how": "3:4 크롭(위 40%) → 720×960 WebP q78"
+    },
+    {
+      "file": "art/hero-jeong.webp",
+      "bytes": 110744,
+      "size": [
+        720,
+        960
+      ],
+      "prompt": "tools/art/prompts/33_hero_jeong.txt",
+      "promptSha256": "133c66869a99f9c1c06c7bea11ff854863e90817e80f1f08dbf21bae0ffc039e",
+      "rawSha256": "8c239f6c24ebc145b327f50b7e9bd3cc0ffc9889f2389aa06852ffc5a2b327a5",
+      "how": "3:4 크롭(위 40%) → 720×960 WebP q78"
+    },
+    {
+      "file": "art/hero-mu.webp",
+      "bytes": 156136,
+      "size": [
+        720,
+        960
+      ],
+      "prompt": "tools/art/prompts/34_hero_mu.txt",
+      "promptSha256": "f53a072216de155d8e3c5cd942a053e91110f90a894094e47b9357540983d6ff",
+      "rawSha256": "03159330e99b1098b62fc80ee692a3c81a7bc743d6d06f25213662d49f68cc46",
+      "how": "3:4 크롭(위 40%) → 720×960 WebP q78"
+    },
+    {
+      "file": "art/hero-gi.webp",
+      "bytes": 158526,
+      "size": [
+        720,
+        960
+      ],
+      "prompt": "tools/art/prompts/35_hero_gi.txt",
+      "promptSha256": "19fce84aeda75ade2ec9041fb9be576a320bf9fad4fe2862746a4ed4223a8f77",
+      "rawSha256": "43d552662833dbf0112e665af80dcc73df97dcb2ee2c54eae718fef92a952ccc",
+      "how": "3:4 크롭(위 40%) → 720×960 WebP q78"
+    },
+    {
+      "file": "art/hero-gyeong.webp",
+      "bytes": 144128,
+      "size": [
+        720,
+        960
+      ],
+      "prompt": "tools/art/prompts/36_hero_gyeong.txt",
+      "promptSha256": "31aef9212f0d8cc1a6c44c15c01b3c21ac9e7ed3e497c6e86151ed7101db36e8",
+      "rawSha256": "e7478091508437c9f1166a1bab6336017dc0b59b3042b2e80db8c6d18be55bf0",
+      "how": "3:4 크롭(위 40%) → 720×960 WebP q78"
+    },
+    {
+      "file": "art/hero-sin.webp",
+      "bytes": 157500,
+      "size": [
+        720,
+        960
+      ],
+      "prompt": "tools/art/prompts/37_hero_sin.txt",
+      "promptSha256": "5a8c6735f4585fc1510c6ccd60826032d0517e8c28ea22a5bbe45c7dbba489c1",
+      "rawSha256": "235648007a8b1e6fe2e254d6db155d1190a9213684fba2a4cb871d7b196af71e",
+      "how": "3:4 크롭(위 40%) → 720×960 WebP q78"
+    },
+    {
+      "file": "art/hero-im.webp",
+      "bytes": 195054,
+      "size": [
+        720,
+        960
+      ],
+      "prompt": "tools/art/prompts/38_hero_im.txt",
+      "promptSha256": "9233a0ffe4bccaca85403144bcff2b27fff949792a0746f23eb107feb36d614b",
+      "rawSha256": "368f753e248ec062e7def00602fc4d595247fefa0dd3c06c075b194c73248204",
+      "how": "3:4 크롭(위 40%) → 720×960 WebP q78"
+    },
+    {
+      "file": "art/hero-gye.webp",
+      "bytes": 147266,
+      "size": [
+        720,
+        960
+      ],
+      "prompt": "tools/art/prompts/39_hero_gye.txt",
+      "promptSha256": "b7e29fdbc3043df6f332d74c22d703d7cbde8b63c45b8a852a1fe963ae145da8",
+      "rawSha256": "847407f3bf4a6a07f195ed3e6736ac4d3f7c226b63da008e45a2ea6b96257b8d",
+      "how": "3:4 크롭(위 40%) → 720×960 WebP q78"
+    },
+    {
+      "file": "art/hero-backdrop.webp",
+      "bytes": 320536,
+      "size": [
+        1600,
+        900
+      ],
+      "prompt": "tools/art/prompts/40_hero_backdrop.txt",
+      "promptSha256": "8980e1f3bb46d7c331bfb61707d4d4da4d69a3134a6d400f7e74fcf2220bdc6e",
+      "rawSha256": "d65f7883c0fb5a350f6f8eb2f6fecc54210f8fadc919978c457574cde7c08ebc",
+      "how": "16:9 → 1600×900 WebP q76"
+    },
+    {
       "file": "art/key-moonjar.webp",
       "bytes": 174246,
       "size": [
